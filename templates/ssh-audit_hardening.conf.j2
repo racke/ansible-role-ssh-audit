@@ -1,0 +1,7 @@
+# Restrict key exchange, cipher, and MAC algorithms, as per sshaudit.com
+# hardening guide.
+
+KexAlgorithms {{ ssh_audit_kex_algorithms }}
+Ciphers {{ ssh_audit_ciphers }}
+MACs {{ ssh_audit_macs }}
+HostKeyAlgorithms {{ ssh_host_key_algorithms }}
